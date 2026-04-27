@@ -16,7 +16,7 @@
                             <!-- SKU -->
                             <div>
                                 <label for="sku" class="block text-gray-700 text-sm font-bold mb-2">Kode Barang (SKU) *</label>
-                                <input type="text" name="sku" id="sku" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline @error('sku') border-red-500 @enderror" value="{{ old('sku') }}" required placeholder="Contoh: BRG-001">
+                                <input type="text" name="sku" id="sku" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline @error('sku') border-red-500 @enderror" value="{{ old('sku') }}" placeholder="Contoh: BRG-001">
                                 @error('sku')
                                     <p class="text-red-500 text-xs italic mt-2">{{ $message }}</p>
                                 @enderror
@@ -25,7 +25,7 @@
                             <!-- Kategori -->
                             <div>
                                 <label for="category_id" class="block text-gray-700 text-sm font-bold mb-2">Pilih Kategori *</label>
-                                <select name="category_id" id="category_id" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline @error('category_id') border-red-500 @enderror" required>
+                                <select name="category_id" id="category_id" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline @error('category_id') border-red-500 @enderror">
                                     <option value="">-- Pilih Kategori --</option>
                                     @foreach($categories as $category)
                                         <option value="{{ $category->id }}" {{ old('category_id') == $category->id ? 'selected' : '' }}>
@@ -41,7 +41,7 @@
 
                         <div class="mb-4">
                             <label for="name" class="block text-gray-700 text-sm font-bold mb-2">Nama Barang *</label>
-                            <input type="text" name="name" id="name" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline @error('name') border-red-500 @enderror" value="{{ old('name') }}" required placeholder="Contoh: Laptop Asus">
+                            <input type="text" name="name" id="name" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline @error('name') border-red-500 @enderror" value="{{ old('name') }}" placeholder="Contoh: Laptop Asus">
                             @error('name')
                                 <p class="text-red-500 text-xs italic mt-2">{{ $message }}</p>
                             @enderror
@@ -51,7 +51,7 @@
                             <!-- Satuan -->
                             <div>
                                 <label for="unit" class="block text-gray-700 text-sm font-bold mb-2">Satuan (Unit) *</label>
-                                <input type="text" name="unit" id="unit" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline @error('unit') border-red-500 @enderror" value="{{ old('unit') }}" required placeholder="Contoh: Pcs, Kg, Box">
+                                <input type="text" name="unit" id="unit" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline @error('unit') border-red-500 @enderror" value="{{ old('unit') }}" placeholder="Contoh: Pcs, Kg, Box">
                                 @error('unit')
                                     <p class="text-red-500 text-xs italic mt-2">{{ $message }}</p>
                                 @enderror
@@ -60,7 +60,7 @@
                             <!-- Harga -->
                             <div>
                                 <label for="price" class="block text-gray-700 text-sm font-bold mb-2">Harga Standar *</label>
-                                <input type="number" name="price" id="price" min="0" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline @error('price') border-red-500 @enderror" value="{{ old('price', 0) }}" required>
+                                <input type="number" name="price" id="price" min="0" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline @error('price') border-red-500 @enderror" value="{{ old('price', 0) }}">
                                 @error('price')
                                     <p class="text-red-500 text-xs italic mt-2">{{ $message }}</p>
                                 @enderror
